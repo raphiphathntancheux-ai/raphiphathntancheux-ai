@@ -41,6 +41,3 @@ I am Sun (16Y) — Student & Aspiring Developer
 
 ---
 
-### 📫 Socials
-<p align="left">
-  <a href="mailto:raphiphathntancheux@gmail.com"><img src="
