@@ -11,8 +11,9 @@ I am sun
 ### 🏆 Certificates
 
 <p align="left">
-  <img src="./cert-link.jpg"/>
+  <img src="./cert-link..jpg"/>
   <img src="./cert-google-prompting.jpg"/>
+  
 
 </p>
 ---
