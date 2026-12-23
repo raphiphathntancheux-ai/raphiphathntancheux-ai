@@ -18,7 +18,6 @@ I am Sun (16Y) — Student & Aspiring Developer
 <p align="left">
   <img src="./cert-link..webp" width="320" alt="LINK LCCE Certificate" />
   <img src="./cert-google-prompting.jpg" width="320" alt="Google Prompting Essentials" />
-  <img src="./cert-google-ai.jpg" width="320" alt="Google AI Essentials" />
 </p>
 
 ---
