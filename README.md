@@ -1,4 +1,4 @@
-# สวัสดีครับ ชื่อ ระพีพัฒน์ ตันเชื้อ (Sun) 👋
+# สวัสดีครับ ชื่อ ระพีพัฒน์ ตันเชื้อ ชื่อเล่น (Sun) 👋
 
 ### About Me
 I am Sun (16Y) — Student & Aspiring Developer
