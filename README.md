@@ -15,10 +15,6 @@ I am Sun (16Y) — Student & Aspiring Developer
 
 ---
 
-### 🚀 Featured Projects
-- **[Project_Rapeepat](https://github.com/raphiphathntancheux-ai/Project_Rapeepat)** — โปรเจกต์พัฒนาเว็บด้วย HTML *(สามารถแก้เพิ่มคำอธิบายสั้นๆ ตรงนี้ได้เลย)*
-- **[Project_Rapeepat012](https://github.com/raphiphathntancheux-ai/Project_Rapeepat012)** — โปรเจกต์พัฒนาเว็บด้วย HTML *(สามารถแก้เพิ่มคำอธิบายสั้นๆ ตรงนี้ได้เลย)*
-
 ---
 
 ### 🏆 Certificates
