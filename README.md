@@ -9,7 +9,15 @@ I am Sun (16Y) — Student & Aspiring Developer
 
 ---
 
+### 💪 Strengths (จุดแข็งในการทำงาน)
+1. **ตรงต่อเวลา (Punctuality):** จัดการเวลาได้ดี ส่งงานและเข้าร่วมประชุมหรือนัดหมายตรงเวลาอย่างสม่ำเสมอ
+2. **รับผิดชอบงานที่ได้รับมอบหมาย (Accountability):** ทำงานที่ได้รับมอบหมายจนเสร็จตามขอบเขตและมาตรฐานที่ตกลงกันไว้ พร้อมติดตามผลและแจ้งความคืบหน้าอย่างชัดเจน
 
+---
+
+### 🚀 Featured Projects
+- **[Project_Rapeepat](https://github.com/raphiphathntancheux-ai/Project_Rapeepat)** — โปรเจกต์พัฒนาเว็บด้วย HTML *(สามารถแก้เพิ่มคำอธิบายสั้นๆ ตรงนี้ได้เลย)*
+- **[Project_Rapeepat012](https://github.com/raphiphathntancheux-ai/Project_Rapeepat012)** — โปรเจกต์พัฒนาเว็บด้วย HTML *(สามารถแก้เพิ่มคำอธิบายสั้นๆ ตรงนี้ได้เลย)*
 
 ---
 
@@ -18,7 +26,12 @@ I am Sun (16Y) — Student & Aspiring Developer
 <p align="left">
   <img src="./cert-link..webp" width="320" alt="LINK LCCE Certificate" />
   <img src="./cert-google-prompting.jpg" width="320" alt="Google Prompting Essentials" />
+  <img src="./cert-google-ai.jpg" width="320" alt="Google AI Essentials" />
 </p>
+
+* **LINK® Certified Network Cabling for Engineering (LCCE)** — LINK ASIA LIMITED (รหัส: `131125-LCCE-20256363-02`)
+* **Google Prompting Essentials** — Coursera ([Verify Certificate](https://coursera.org/verify/specialization/FNA95YONIV1K))
+* **Google AI Essentials** — Coursera ([Verify Certificate](https://coursera.org/verify/specialization/EKLYE54YS5QI))
 
 ---
 
@@ -36,14 +49,4 @@ I am Sun (16Y) — Student & Aspiring Developer
 
 ### 📫 Socials
 <p align="left">
-  <a href="mailto:raphiphathntancheux@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/raphiphathntancheux-ai"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
----
-
-### 📊 My GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=raphiphathntancheux-ai&show_icons=true&theme=dark" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raphiphathntancheux-ai&layout=compact&theme=dark" height="165" />
-</p>
+  <a href="mailto:raphiphathntancheux@gmail.com"><img src="
