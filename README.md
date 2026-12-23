@@ -22,12 +22,10 @@ I am Sun (16Y) — Student & Aspiring Developer
 <p align="left">
   <img src="./cert-link..webp" width="320" alt="LINK LCCE Certificate" />
   <img src="./cert-google-prompting.jpg" width="320" alt="Google Prompting Essentials" />
-  <img src="./cert-google-ai.jpg" width="320" alt="Google AI Essentials" />
 </p>
 
 * **LINK® Certified Network Cabling for Engineering (LCCE)** — LINK ASIA LIMITED (รหัส: `131125-LCCE-20256363-02`)
 * **Google Prompting Essentials** — Coursera ([Verify Certificate](https://coursera.org/verify/specialization/FNA95YONIV1K))
-* **Google AI Essentials** — Coursera ([Verify Certificate](https://coursera.org/verify/specialization/EKLYE54YS5QI))
 
 ---
 
