@@ -8,17 +8,13 @@ I am sun
 
 ---
 
-### 🏆 Certificates & Achievements
-* **LINK® Certified Network Cabling for Engineering (LCCE)** — LINK ASIA LIMITED  
-  * ออกเมื่อ: 13 พฤศจิกายน 2025 (หมดอายุ: 13 พฤศจิกายน 2028)  
-  * รหัสใบรับรอง: `131125-LCCE-20256363-02`
-* **Google Prompting Essentials** — Coursera (Google)  
-  * ออกเมื่อ: 18 กันยายน 2025  
-  * [ตรวจสอบใบรับรอง (Verify)](https://coursera.org/verify/specialization/FNA95YONIV1K)
-* **Google AI Essentials** — Coursera (Google)  
-  * ออกเมื่อ: 18 กันยายน 2025  
-  * [ตรวจสอบใบรับรอง (Verify)](https://coursera.org/verify/specialization/EKLYE54YS5QI)
+### 🏆 Certificates
 
+<p align="left">
+  <img src="./cert-link.jpg" width="300" />
+  <img src="./cert-google-prompting.jpg" width="300" />
+  <img src="./cert-google-ai.jpg" width="300" />
+</p>
 ---
 
 ### Tech Stack & Tools
